@@ -1,0 +1,12 @@
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.0,<3
+seaborn>=0.13,<1
+ydata-profiling>=4.10
+ipykernel>=6.29
+ipywidgets>=8.1
+nbconvert>=7.16
+scikit-learn>=1.5
+lightgbm>=4.3
+xgboost>=2.0
+setuptools<81  # ydata-profiling still imports pkg_resources
